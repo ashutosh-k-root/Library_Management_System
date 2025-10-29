@@ -1,0 +1,10 @@
+
+bookId=101,title=The Great Gatsby,author=F. Scott Fitzgerald,genre=Fiction,isAvailable=true
+bookId=102,title=1984,author=George Orwell,genre=Dystopian,isAvailable=true
+bookId=103,title=To Kill a Mockingbird,author=Harper Lee,genre=Classic,isAvailable=true
+bookId=104,title=Pride and Prejudice,author=Jane Austen,genre=Romance,isAvailable=true
+bookId=105,title=The Catcher in the Rye,author=J.D. Salinger,genre=Fiction,isAvailable=true
+bookId=106,title=Brave New World,author=Aldous Huxley,genre=Dystopian,isAvailable=true
+bookId=107,title=The Hobbit,author=J.R.R. Tolkien,genre=Fantasy,isAvailable=true
+bookId=108,title=War and Peace,author=Leo Tolstoy,genre=Historical,isAvailable=true
+Book{id='B10', title='fdsgbvhbj', author='gh', genre='edtfhjbn'}

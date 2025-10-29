@@ -1,0 +1,5 @@
+memberId=001,name=John Doe,borrowedBooks=[101,103,105]
+memberId=002,name=Jane Smith,borrowedBooks=[102,104]
+memberId=003,name=Alice Johnson,borrowedBooks=[106]
+memberId=004,name=Bob Brown,borrowedBooks=[]
+memberId=005,name=Charlie Davis,borrowedBooks=[107,108]
